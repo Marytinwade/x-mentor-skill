@@ -275,3 +275,19 @@ Made with [女娲.skill](https://github.com/alchaincyf/nuwa-skill)
 </div>
 
 **花叔的其他作品**：[Bird Album 鸟类图鉴](https://birdalbum.com/zh/?utm_source=github&utm_medium=readme&utm_campaign=footer-x-mentor-skill)，世界上每一种鸟一张插画 · [Sea Album 海洋生物图鉴](https://seaalbum.com/zh/?utm_source=github&utm_medium=readme&utm_campaign=footer-x-mentor-skill)，按颜色和类别认海洋生物 · [全部作品](https://www.huasheng.ai/works/?utm_source=github&utm_medium=readme&utm_campaign=footer-x-mentor-skill)
+
+
+## API Design Principles
+
+These principles guide every x-mentor-skill API change.
+
+1. **RESTful URLs** — nouns for resources, HTTP verbs for actions
+2. **JSON by default** — no XML; use problem+json for errors
+3. **Filter, sort, paginate** — every list endpoint supports `?filter=`, `?sort=`, `?limit=`
+4. **Stateless** — no server-side sessions; tokens only
+5. **Idempotent writes** — `PUT` / `DELETE` safe to retry; `POST` uses `Idempotency-Key`
+6. **Version in path** — `/api/v1/items`, `/api/v2/items` (no query-param versioning)
+7. **Rate limit everything** — public endpoints get capped; retry with backoff
+8. **Deprecate gracefully** — add `Sunset` header, support at least one minor release
+
+Violation? Open a PR review comment.
