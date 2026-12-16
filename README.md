@@ -291,3 +291,11 @@ These principles guide every x-mentor-skill API change.
 8. **Deprecate gracefully** — add `Sunset` header, support at least one minor release
 
 Violation? Open a PR review comment.
+
+
+## Maintenance Status
+This repository is maintained on a best-effort basis.
+Response times may be slow. Critical bugs will be prioritized.
+Feature requests may be deferred or closed.
+## License
+[![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
