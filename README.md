@@ -299,3 +299,34 @@ Response times may be slow. Critical bugs will be prioritized.
 Feature requests may be deferred or closed.
 ## License
 [![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
+
+## Configuration Reference
+
+```yaml
+repo:
+  # Server
+  port: 8080
+  context-path: /api
+
+  # Database
+  database:
+    url: jdbc:postgresql://localhost:5432/x-mentor-skill
+    username: admin
+    password: ${DB_PASSWORD}
+    pool:
+      max-size: 20
+      min-idle: 5
+
+  # Cache
+  cache:
+    provider: redis  # or caffeine
+    ttl-seconds: 300
+    max-entries: 10000
+
+  # Features
+  features:
+    multi-tenant: true
+    audit-log: true
+    api-docs: true
+```
